@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "project-connect-node",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/project-connect-node",
+  "entry_source": "source/project-connect-node.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
