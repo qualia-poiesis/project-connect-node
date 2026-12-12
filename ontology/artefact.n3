@@ -151,3 +151,5 @@ design:CostShape a sh:NodeShape ;
 <https://qualia.poiesis.org/entities/project-connect-node> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/project-connect-node> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/project-connect-node#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/project-connect-node#socket-stocking-aref> .
